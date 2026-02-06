@@ -1,12 +1,12 @@
 # Multi-Language Program
 
 ## Usage
-Make sure to get the missing dependancies:
-### NPM Dependancies For TS
+Make sure to get the missing dependencies:
+### NPM Dependencies For TS
 ```sh
 npm install
 ```
-### C# Dependancies
+### C# Dependencies
 ```sh
 dotnet new console
 ```
