@@ -1,0 +1,8 @@
+#include <print>
+
+using std::println;
+
+
+int main() {
+    println("C++ ran");
+}
